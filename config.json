@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Live TV",
+    "icon": "https://m.media-amazon.com/images/I/31ZV+OhcUdL.jpg",
+    "locked": true,
+    "categories": [
+      {
+        "name": "Live Channels",
+        "m3u": "http://iptv-org.github.io/iptv/index.m3u",
+        "epg": "http://yourserver.com/epg.xml",
+        "icon": "http://yourserver.com/icons/live.png"
+      },
+      {
+        "name": "Highlights",
+        "m3u": "http://yourserver.com/highlights.m3u",
+        "icon": "http://yourserver.com/icons/highlights.png"
+      }
+    ]
+  },
+  {
+    "name": "Movies",
+    "icon": "http://yourserver.com/icons/movies.png",
+    "locked": false,
+    "categories": [
+      {
+        "name": "Action",
+        "m3u": "http://yourserver.com/action.m3u",
+        "epg": "http://yourserver.com/epg.xml"
+      }
+    ]
+  }
+]
+
+
